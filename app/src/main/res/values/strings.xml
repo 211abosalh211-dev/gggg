@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">المتعقب</string>
+    <string name="splash_logo_desc">شعار الدرع السيبراني بالرادار لتطبيق المتعقب</string>
+    <string name="splash_subtitle">PARENTAL CONTROL SYSTEM</string>
+    <string name="splash_loading">جاري تهيئة النظام الآمن...</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cyber_bg_dark">#FF05080D</color>
+    <color name="cyber_surface">#FF0C1522</color>
+    <color name="neon_cyan">#FF00E5FF</color>
+    <color name="neon_blue">#FF0077FF</color>
+    <color name="neon_green">#FF00FF9D</color>
+    <color name="neon_red">#FFFF3366</color>
+    <color name="ic_launcher_bg">#FF040C17</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

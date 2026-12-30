@@ -1,0 +1,6 @@
+{
+  "name": "المتعقب",
+  "description": "واجهة تطبيق المتعقب للرقابة الأبوية بتصميم سيبراني داكن مع بوابة ترخيص وتفعيل وشاشة بداية مخصصة وحماية FLAG_SECURE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
